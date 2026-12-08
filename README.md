@@ -12,7 +12,7 @@ radiko(HLS対応版)のTime Free用Downloaderです。
 ## 開発環境
 - Fedora 44 7.3.8-300.fc45.x86_64
 - Python 3.15.2
-- ffmpeg 9.0.2
+- ffmpeg 9.0.3
 
 ## Addtional Programs
 - ffmpeg
